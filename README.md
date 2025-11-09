@@ -1,4 +1,10 @@
-## Hi there 👋
+👋 Hi, I’m Sunny Sirohi — known here as beingwisesunny
+💻 Passionate about learning, building, and sharing coding knowledge
+🌱 Currently learning Web Development and exploring open source / GitHub Projects
+🚀 On a journer to become a full stack web developer / code smart.learner constantly
+🎓Studying computer science & engineering at BITS 
+Ghaziabad
+📫 Reach me at: sunnysirohi2903@gmail.com
 
 <!--
 **beingwisesunny/beingwisesunny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
